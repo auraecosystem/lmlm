@@ -1,7 +1,7 @@
 ---
-tittle: Local Multi-linear model
-url: LMLM.dev
-doc: Local Multi-Language Model # Local Multi-linear model 
+tittle: 🔥 LMLM — Local Multilingual Linear Model.
+pd: site - [x](url)
+doc: Local MultiLanguage large Model # Local Multilingual linear model 
 ---
 
 ```lmlm_banner.sctm
@@ -110,7 +110,7 @@ Modular AI & Memory Matrix
 ![Build](https://img.shields.io/badge/build-passing-brightgreen)  
 ![Python Version](https://img.shields.io/badge/python-3.11-blue)  
 ![License](https://img.shields.io/badge/license-MIT-green)  
-![GitHub stars](https://img.shields.io/github/stars/Web4application/lmlm?style=social)  
+![GitHub stars](https://img.shields.io/github/stars/auraecosytem/lmlmodel?style=social)  
 ![Issues](https://img.shields.io/github/issues/Web4application/lmlm)  
 ![Docker Pulls](https://img.shields.io/docker/pulls/Web4application/lmlm)  
 ![Docs](https://img.shields.io/badge/docs-online-blue)
@@ -155,10 +155,13 @@ image = client.text_to_image(
 # Clone the repo
 git clone https://github.com/auraecosystem/lmlm.git
 cd lmlmodel
+cd lmlmnexus
+cd lmlmllama
 # Optional: setup virtual environment
 python3 -m venv venv
 source venv/bin/activate
 gem install ollama-rb
+gem install lmlmllama
 
 # Install dependencies
 pip install -r requirements.txt
@@ -179,12 +182,12 @@ lmlm init my_project
 lmlm prompt "Create a Python function to reverse a string"
 
 # Analyze existing scripts
-lmlm analyze ./my_project
+lmlm analyze ./my_project.repo
 ``
 ⸻
 ```
 Folder Structure (Suggested)
-```cpp
+```bash
 lmlm/
 ├── core/            # Core engine & AI logic
 ├── tools/           # Utility scripts and helpers
