@@ -50,9 +50,8 @@ This document contains web-ready HTML, inline-styled CSS, and Markdown snippets 
 ```
 ## 2. Copy-Paste HTML Code Snippet
 Use this inline HTML snippet in any web application, dashboard, or HTML document:
-```index.html
-
-<a>
+```html
+<a
 <div style="background-color: #0b0e14; font-family: 'Courier New', Consolas, monospace; white-space: pre; padding: 20px; border-radius: 8px; line-height: 1.25; overflow-x: auto;">
 	<span style="color: #66ffff; font-weight: bold;">      ╔═╗╔═╗╔═╗╔═╗</span>
 	<span style="color: #66ffff; font-weight: bold;">      ║L║║M║║L║║M║</span>
@@ -118,7 +117,7 @@ Modular AI & Memory Matrix
 
 ## About LMLM
 
-``LMLM — Local Multi-Language AI Model``
+```LMLM — Local multilingual/functional linear AI Model```
 LMLM is your all-in-one, local AI toolkit for coding across multiple languages. Generate, analyze, and automate code directly on your machine — no cloud required. Fast, modular, and designed for developers who want AI to work **with them**, not somewhere else. From Python to Swift, LMLM handles it all. Build smarter, test faster, and stay fully in control.  
 
 **GitHub Tagline (About field)** LMLM — Your local, `multi-language AI` toolkit for `coding, analysis, and automation`.
@@ -127,11 +126,12 @@ LMLM is your all-in-one, local AI toolkit for coding across multiple languages. 
 
 ## Features
 
-- **```Multi-language support```:** Python, JavaScript, Swift, Java, C++, and more.  
+- `Multi-language  support`:** Python, JavaScript, Swift, Java, C++, and more.  `multilingual multipurpose multifunctional linear `
 - **Local execution:** Run models and scripts entirely on your machine.  
 - **AI-assisted development:** Auto-generate code, analyze scripts, scaffold projects.  
 - **CLI-first:** Command-line interface for fast workflow integration.  
-- **Modular & extendable:** Add your own tools, scripts, and AI models easily.  
+- **Modular & extendable:** Add your own tools, scripts, and AI models easily.
+  
 ```python
 import os
 from huggingface_hub import InferenceClient
@@ -169,9 +169,8 @@ pip install -r requirements.txt
 ```
 ⸻
 
-```CLI Usage```
 
-```bash
+```Md
 # Run the main AI workflow
 lmlm run
 
@@ -183,9 +182,9 @@ lmlm prompt "Create a Python function to reverse a string"
 
 # Analyze existing scripts
 lmlm analyze ./my_project.repo
-``
-⸻
 ```
+⸻
+
 Folder Structure (Suggested)
 ```bash
 lmlm/
@@ -200,7 +199,8 @@ lmlm/
 ```
 ⸻
 
-```RECONSTRUCT.md
+
+
 
 # Hello!
 Below you can find a outline of how to reproduce my solution for the <Competition Name> competition.
@@ -215,23 +215,23 @@ comp_preds                   : model predictions
 train_code                  : code to rebuild models from scratch
 predict_code                : code to generate predictions from model binaries
 
-#HARDWARE:
+HARDWARE:
 (The following specs were used to create the original solution)
 Ubuntu 16.04 LTS (512 GB boot disk)
 n1-standard-16 (16 vCPUs, 60 GB memory)
 1 x NVIDIA Tesla P100
 
-#SOFTWARE (python packages are detailed separately in `requirements.txt`):
+# SOFTWARE (python packages are detailed separately in `requirements.txt`):
 Python 3.5.1
 CUDA 8.0
 cuddn 7.1.4.18
 nvidia drivers v.384
--- Equivalent Dockerfile for the GPU installs: `https://gitlab.com/nvidia/cuda/blob/ubuntu16.04/8.0/runtime/cudnn7/Dockerfile`
+-- Equivalent Dockerfile for the GPU installs:[x](https://gitlab.com/nvidia/cuda/blob/ubuntu16.04/8.0/runtime/cudnn7/Dockerfile)`
 
 #DATA SETUP ([assumes the [Kaggle API](https://github.com/Kaggle/kaggle-api) is installed)
 
 # below are the shell commands used in each step, as run from the top level directory:
-#>bash>
+# >bash>
 mkdir -p data/stage1/
 cd data/stage1/
 kaggle competitions download -c <competition name> -f train.csv
@@ -241,7 +241,7 @@ cd ../data/stage1/
 kaggle competitions download -c <competition name> -f test_stage_2.csv
 cd..
 
-#>DATA PROCESSING>
+# >DATA PROCESSING>
 
 # The train/predict code will also call this script if it has not already been run on the relevant data.
 python ./train_code/prepare_data.py --data_dir=data/stage1/ --output_dir=data/stage1_cleaned
@@ -294,9 +294,10 @@ MIT License￼
 7. **Suggested folder structure**  
 8. **Contribution guidelines**  
 9. **License info**  
-```
+``
 
 ```python
+
 def ansi_256_to_hex(code):
     # Standard 256-color conversion rules for 16-231
     if 16 <= code <= 231:
