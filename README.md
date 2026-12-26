@@ -153,8 +153,8 @@ image = client.text_to_image(
 
 ```bash
 # Clone the repo
-git clone https://github.com/Web4application/lmlm.git
-cd lmlm
+git clone https://github.com/auraecosystem/lmlm.git
+cd lmlmodel
 # Optional: setup virtual environment
 python3 -m venv venv
 source venv/bin/activate
