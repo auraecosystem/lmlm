@@ -3,7 +3,7 @@ lmlm run
 lmlmxtend dev
 lmlmodel test
 # Initialize a new multi-language project
-lmlm init my_project
+lmlm init my_project.repo
 
 # Generate code from a prompt
 lmlm prompt "Create a Python function to reverse a string"
