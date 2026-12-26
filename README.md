@@ -153,13 +153,21 @@ image = client.text_to_image(
 
 ```bash
 # Clone the repo
-git clone https://github.com/auraecosystem/lmlm.git
+git clone https://github.com/qubuhub-ics/lmlm.git
+git clone https://github.com/auraecosystem/Lmlmxtend.git
 cd lmlmodel
 cd lmlmnexus
 cd lmlmllama
+cd lmlmxtend
 # Optional: setup virtual environment
-python3 -m venv venv
+python3 -m venv .venv
 source venv/bin/activate
+gem install node-llama-cpp
+llama.cpp
+Ollama
+GenerativeModelscript 
+quantummechanics 
+Gemma lmlmodel
 gem install ollama-rb
 gem install lmlmllama
 
