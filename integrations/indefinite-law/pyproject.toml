@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lmlm-indefinite-law"
+version = "0.1.0"
+description = "Optional, verified SAT reasoning adapter for LMLM"
+requires-python = ">=3.10"
+dependencies = [
+  "indefinite-law @ git+https://github.com/auraecosystem/INDEFINITE-LAW-CONJECTURE.git@77a7f66cc17a8dd13e5abe27c6711c419a6dc900"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+lmlm-ilc = "lmlm_indefinite_law.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
